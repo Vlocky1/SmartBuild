@@ -1,0 +1,15 @@
+id = "smartbuild"
+name = "SmartBuild"
+version = "0.2.0"
+description = "Prolonge intelligemment une structure : clic droit sur une face avec un bâton de blaze, le motif est détecté et continué. /sb pour les réglages."
+authors = ["Vlocky1"]
+license = "MIT"
+homepage = "https://github.com/Vlocky1/SmartBuild"
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+
+[native]
+game = "26.3"
+horizon = "11cd4438f756aa5ed1fb90802dfde0cf7a9e38be"
+mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"

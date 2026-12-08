@@ -1,0 +1,14 @@
+[package]
+name = "mod-smartbuild"
+version = "0.2.0"
+edition = "2024"
+license = "MIT"
+publish = false
+
+[dependencies]
+# The pinned SDK's API crate, fetched into .horizon/sdk/ by the launcher (or any `cargo horizon-mod` command).
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }
+
+# The SDK build this mod is made for.
+[package.metadata.horizon]
+sdk = "11cd4438f756aa5ed1fb90802dfde0cf7a9e38be"
