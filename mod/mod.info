@@ -1,0 +1,2 @@
+{ "name": "SmartBuild", "author": "toi", "version": "0.1.0",
+  "description": "Prolonge intelligemment les structures (coeur en Rust)" }
