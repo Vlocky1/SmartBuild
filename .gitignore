@@ -1,2 +1,2 @@
-rust/target/
-*.zip
+/target
+/.horizon
