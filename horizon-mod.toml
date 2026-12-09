@@ -1,6 +1,6 @@
 id = "smartbuild"
 name = "SmartBuild"
-version = "0.2.0"
+version = "0.3.0"
 description = "Prolonge intelligemment une structure : clic droit sur une face avec un bâton de blaze, le motif est détecté et continué. /sb pour les réglages."
 authors = ["Vlocky1"]
 license = "MIT"

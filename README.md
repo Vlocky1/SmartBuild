@@ -8,7 +8,8 @@ continuant son motif.
 1. Prends un **bâton de blaze** en main.
 2. Clic droit sur la face au bout de ton mur ou de ton bâtiment : la zone se colle à cette face, centrée sur le bloc
    visé, et s'étend vers l'extérieur.
-3. Le mod lit la structure derrière la face (32 blocs par défaut), trouve la période du motif (une fenêtre tous les 5
+3. Bâton en main, un hologramme cyan montre la zone et un cube translucide sur chaque bloc qui sera posé.
+4. Le mod lit la structure derrière la face (32 blocs par défaut), trouve la période du motif (une fenêtre tous les 5
    blocs, un créneau tous les 2...) et le prolonge dans la zone. Sans motif, il extrude le profil.
 
 | Commande | Effet |
@@ -21,7 +22,7 @@ continuant son motif.
 ## Limites
 
 - Un élément unique en bout de structure (tour d'angle, pignon) est répété : vise une section « courante ».
-- Pas encore d'aperçu de la zone avant le clic.
+- L'hologramme suit tes réglages `/sb` en solo ; sur un serveur distant, il montre la zone par défaut.
 - Le bloc est copié, pas le contenu des coffres.
 
 ## Structure
